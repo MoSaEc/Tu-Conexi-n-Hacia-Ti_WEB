@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<!--
+  ============================================
+  Proyecto: Página web "Tu conexión hacia ti"
+  Nombre: Dana Yareli Márquez Ortega
+  Carrera: Mercadotecnia
+  Descripción: Proyecto de página web, desde el tema 1
+  redactado en clase hasta finalizar.
+  Este archivo (index.html) tiene el contenido de la
+  página: los textos, las tarjetas y los botones.
+  ============================================
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu conexión hacia ti</title>
+  <!-- Aquí se conecta el archivo de estilos -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Corazones flotantes del fondo (solo decoración) -->
+  <div class="fondo" aria-hidden="true">
+    <span>♡</span><span>✧</span><span>♡</span><span>✿</span><span>♡</span><span>✧</span>
+  </div>
+
+  <div class="pagina">
+
+    <!-- ================= MENÚ LATERAL ================= -->
+    <aside class="barra-lateral">
+      <div class="marca">
+        <img class="logo" src="img/logo.png" alt="Logo de Tu conexión hacia ti">
+        <h2>Tu conexión<br><span>hacia ti</span></h2>
+        <p class="lema-mini">Crece y confía en más en ti.</p>
+      </div>
+
+      <!-- Menú solo visual: los botones no llevan a ningún lado -->
+      <nav class="menu">
+        <a class="activo"><span>⌂</span> Inicio</a>
+        <a><span>◇</span> Productos</a>
+        <a><span>★</span> Mi Proyecto</a>
+        <a><span>✿</span> Análisis PESTEL</a>
+        <a><span>♡</span> Interactivo</a>
+        <a><span>✉</span> Contacto</a>
+      </nav>
+
+      <p class="frase-lateral">Tu mejor versión<br>empieza aquí <span>♡</span></p>
+      <img class="mariposa-lateral" src="img/mariposa.png" alt="">
+    </aside>
+
+    <!-- ================= CONTENIDO ================= -->
+    <main class="contenido">
+
+      <!-- Barra superior: buscador decorativo y perfil -->
+      <header class="barra-superior">
+        <label class="buscador">
+          <input type="text" placeholder="Buscar..." readonly>
+          <span>⌕</span>
+        </label>
+        <div class="usuario" title="Mi perfil">●</div>
+      </header>
+
+      <!-- ========== PARTE 1: INICIO ========== -->
+      <section id="inicio">
+        <div class="portada">
+          <img class="mariposa" src="img/mariposa.png" alt="">
+          <h1>Tu conexión<br><span>hacia ti</span> <b>♡</b></h1>
+          <p class="subtitulo">Crece y confía en más en ti.</p>
+          <p class="intro">Descubre nuestra línea de herramientas y recursos
+             para tu bienestar y desarrollo personal.</p>
+          <div class="separador"><span>♡</span></div>
+        </div>
+
+        <!-- Tarjetas de contenedores.
+             Los botones son solo visuales: tienen animación, pero no abren nada. -->
+        <div class="tarjetas">
+          <article class="tarjeta rosa">
+            <h3>Contenedor Motivación</h3>
+            <div class="icono">📓</div>
+            <h4>Guía de Autoestima</h4>
+            <strong>50 g</strong>
+            <p>Encuentra inspiración, reconecta contigo y descubre tu poder.</p>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+
+          <article class="tarjeta lila">
+            <h3>Contenedor Crecimiento</h3>
+            <div class="icono">🌱</div>
+            <h4>Hábitos para tu Bienestar</h4>
+            <strong>50 ml</strong>
+            <p>Pequeños hábitos, grandes cambios en tu vida.</p>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+
+          <article class="tarjeta durazno">
+            <h3>Contenedor Equilibrio</h3>
+            <div class="icono">🪷</div>
+            <h4>Equilibra tu Mente y Emociones</h4>
+            <strong>3.6 g</strong>
+            <p>Cuida tu mente, reduce el estrés y encuentra la calma.</p>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+
+          <article class="tarjeta lila">
+            <h3>Contenedor Éxito</h3>
+            <div class="icono">🏆</div>
+            <h4>Estrategias para Cumplir tus Metas</h4>
+            <strong>250 ml</strong>
+            <p>Organiza tus sueños y avanza con confianza hacia ellos.</p>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+        </div>
+
+        <div class="centro">
+          <button class="boton-grande">
+            🛍 Ver catálogo completo <span>›</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ========== PARTE 2: PRODUCTOS (LAS 4P) ========== -->
+      <section id="productos" class="bloque">
+        <h2 class="titulo-seccion">Descubre herramientas y recursos</h2>
+        <p class="texto-seccion">Consejos y recursos para tu bienestar y desarrollo personal.</p>
+
+        <div class="tarjetas">
+          <article class="tarjeta rosa">
+            <div class="icono">🪷</div>
+            <h4>Productos</h4>
+            <p>Encuentra todo lo que necesitas para cuidar tu mente y tu bienestar.</p>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+
+          <article class="tarjeta lila">
+            <div class="icono">🧠</div>
+            <h4>Precio</h4>
+            <p>Opciones accesibles para acompañarte en tu crecimiento.</p>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+
+          <article class="tarjeta durazno">
+            <div class="icono">📍</div>
+            <h4>Plaza</h4>
+            <p>Recibe nuestros recursos donde y cuando los necesites.</p>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+
+          <article class="tarjeta rosa">
+            <div class="icono">📣</div>
+            <h4>Promoción</h4>
+            <p>Aprovecha nuestras ofertas y descuentos especiales.</p>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- ========== PARTE 3: MI PROYECTO ========== -->
+      <section id="proyecto" class="bloque">
+        <h2 class="titulo-seccion">Aprende y crece con nosotras</h2>
+        <p class="texto-seccion">Explora temas clave de mercadotecnia y desarrollo personal
+           para aplicar en tu vida y alcanzar tus metas.</p>
+
+        <div class="temas">
+          <article class="tema">
+            <div class="tema-icono">◎</div>
+            <div>
+              <h3>1. Las 4P de Mercadotecnia</h3>
+              <p>Conoce qué son y cómo aplicarlas: Producto, Precio, Plaza y Promoción.</p>
+            </div>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+
+          <article class="tema">
+            <div class="tema-icono">💡</div>
+            <div>
+              <h3>2. Desarrollo Personal</h3>
+              <p>Descubre consejos para fortalecer tu confianza, motivación y bienestar.</p>
+            </div>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+
+          <article class="tema">
+            <div class="tema-icono">↗</div>
+            <div>
+              <h3>3. Estrategias y Crecimiento</h3>
+              <p>Aprende a crear estrategias que te acerquen a tus sueños.</p>
+            </div>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+
+          <article class="tema">
+            <div class="tema-icono">♡</div>
+            <div>
+              <h3>4. Conecta Contigo</h3>
+              <p>Encuentra herramientas para equilibrar tu mente, tus emociones y tus metas.</p>
+            </div>
+            <button class="boton-info">Ver más ›</button>
+          </article>
+        </div>
+
+        <!-- Banner de las 4P con la ilustración -->
+        <div class="banner-4p">
+          <img src="img/chica.png" alt="Chica soñando con sus libros">
+          <div>
+            <h3>Me gustaría saber más <span>sobre este tema.</span></h3>
+            <p>Acompáñame a ver las <b>4P's</b></p>
+            <div class="pasos">
+              <span>📖<small>Producto</small></span><i></i>
+              <span>🏷️<small>Precio</small></span><i></i>
+              <span>📍<small>Plaza</small></span><i></i>
+              <span>📣<small>Promoción</small></span>
+            </div>
+            <a class="boton-grande">Ver las 4P's <span>→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== ANÁLISIS PESTEL ========== -->
+      <section id="pestel" class="bloque">
+        <h2 class="titulo-pestel">Análisis PESTEL</h2>
+        <p class="texto-seccion">Identificamos los factores externos que pueden influir en el
+           crecimiento y desarrollo de nuestra página.</p>
+        <div class="separador"><span>♡</span></div>
+
+        <div class="pestel">
+          <article class="factor">
+            <div class="letra">P</div>
+            <div>
+              <h3>Político</h3>
+              <p>Las políticas gubernamentales relacionadas con la educación, el bienestar
+                 y el desarrollo digital pueden favorecer el crecimiento de nuestra página.</p>
+            </div>
+            <div class="factor-icono">🏛️</div>
+          </article>
+
+          <article class="factor">
+            <div class="letra">E</div>
+            <div>
+              <h3>Económico</h3>
+              <p>La situación económica influye en la capacidad de las personas para acceder
+                 a nuestros contenidos y productos. Por eso, ofrecer precios accesibles es clave.</p>
+            </div>
+            <div class="factor-icono">📊</div>
+          </article>
+
+          <article class="factor">
+            <div class="letra">S</div>
+            <div>
+              <h3>Social</h3>
+              <p>Existe un gran interés en temas como autoestima, bienestar emocional y
+                 crecimiento personal, lo que fortalece el propósito de nuestra marca.</p>
+            </div>
+            <div class="factor-icono">👥</div>
+          </article>
+
+          <article class="factor">
+            <div class="letra">T</div>
+            <div>
+              <h3>Tecnológico</h3>
+              <p>El uso de páginas web, redes sociales y herramientas digitales nos permite
+                 compartir contenido, ofrecer servicios y mantener una comunicación cercana.</p>
+            </div>
+            <div class="factor-icono">💻</div>
+          </article>
+
+          <article class="factor">
+            <div class="letra">E</div>
+            <div>
+              <h3>Ecológico</h3>
+              <p>Podemos contribuir al cuidado del medio ambiente mediante opciones digitales,
+                 reduciendo el uso de papel y promoviendo hábitos responsables.</p>
+            </div>
+            <div class="factor-icono">🌍</div>
+          </article>
+
+          <article class="factor">
+            <div class="letra">L</div>
+            <div>
+              <h3>Legal</h3>
+              <p>Es importante cumplir con las normas de protección de datos, respetar los
+                 derechos de autor y seguir las regulaciones de comercio electrónico.</p>
+            </div>
+            <div class="factor-icono">🛡️</div>
+          </article>
+        </div>
+
+        <div class="flor-final">🪷</div>
+      </section>
+
+      <!-- ========== PARTE INTERACTIVA: ARRASTRAR DIÁLOGOS ========== -->
+      <section id="interactivo" class="bloque">
+        <h2 class="titulo-seccion">Arrastra cada diálogo a su contenedor ♡</h2>
+        <p class="texto-seccion">Toma cada frase con el mouse o con tu dedo y suéltala
+           en el contenedor que le corresponde.</p>
+
+        <!-- Frases para arrastrar.
+             data-respuesta dice a qué contenedor pertenece cada frase. -->
+        <div class="frases" id="frases">
+          <div class="frase" data-respuesta="motivacion">💬 Creo en mí</div>
+          <div class="frase" data-respuesta="crecimiento">💬 Un hábito a la vez</div>
+          <div class="frase" data-respuesta="equilibrio">💬 Respiro y me calmo</div>
+          <div class="frase" data-respuesta="exito">💬 Voy por mi meta</div>
+          <div class="frase" data-respuesta="motivacion">💬 Soy suficiente</div>
+          <div class="frase" data-respuesta="equilibrio">💬 Mi paz es primero</div>
+        </div>
+
+        <!-- Contenedores donde se sueltan las frases -->
+        <div class="zonas">
+          <div class="zona rosa" data-zona="motivacion"><h4>📓 Motivación</h4></div>
+          <div class="zona lila" data-zona="crecimiento"><h4>🌱 Crecimiento</h4></div>
+          <div class="zona durazno" data-zona="equilibrio"><h4>🪷 Equilibrio</h4></div>
+          <div class="zona lila" data-zona="exito"><h4>🏆 Éxito</h4></div>
+        </div>
+
+        <p class="mensaje-juego" id="mensajeJuego">Llevas 0 de 6 frases en su lugar.</p>
+        <div class="centro">
+          <button class="boton-grande" id="reiniciar">↺ Jugar otra vez</button>
+        </div>
+      </section>
+
+      <footer id="contacto">
+        ✧ Crece, aprende y confía en ti ♡
+        <small>Elaborado por Dana Yareli Márquez Ortega · Carrera de Mercadotecnia</small>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Aquí se conecta el archivo de funciones -->
+  <script src="funciones.js"></script>
+</body>
+</html>
